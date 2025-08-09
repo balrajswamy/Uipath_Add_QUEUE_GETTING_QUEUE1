@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_4ukJdwWq02P9z0wleFKOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/registration.php" CVScreenId="10877f90-1c9f-4668-86d6-49c1eb570df3" CvTextArea="152, 350, 66, 14" CvTextArgument="Choose..." CvType="Text" DesignTimeRectangle="136, 339, 1166, 38" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='state' tag='SELECT' type='' class='form-control' aaname='State' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ccef2765-0113-4747-be51-21a71115b347" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Uipath Guru | Best Uipath Training in Hyderabad' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="10877f90-1c9f-4668-86d6-49c1eb570df3" CvTextArea="135, 319, 39, 14" CvTextArgument="State" CvType="Text" DesignTimeRectangle="136, 315, 38, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='State' class='form-label' tag='LABEL' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='State' /&gt;" Guid="7e12ed51-e38b-4f54-ab9a-54b6ed160897" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b54a27596ba1f36e098305c673679dc3.png" xmlns="">0br15s0450EuRH_uWksmAYQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

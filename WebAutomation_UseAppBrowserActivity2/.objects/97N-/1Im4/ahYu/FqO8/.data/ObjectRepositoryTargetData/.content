@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M_CsySDI7Uisek6HDSVSCQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/registration.php" CVScreenId="70e66613-f72d-4987-8255-5b14996c4ecb" CvElementArea="131, 387, 1168, 40" CvType="InputBox" DesignTimeRectangle="136, 388, 1166, 38" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='lname' tag='INPUT' type='text' class='form-control' aaname='Last name' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7e15db3f-41c4-4b19-89ac-2f59725df787" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Uipath Guru | Best Uipath Training in Hyderabad' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="70e66613-f72d-4987-8255-5b14996c4ecb" CvTextArea="135, 368, 76, 14" CvTextArgument="Last name" CvType="Text" DesignTimeRectangle="136, 364, 74, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Last name' tag='LABEL' type='' class='form-label' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Last name' /&gt;" Guid="76940dc8-61dd-4a36-8130-7b9234e1caa3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0db08623ecc6bd905afa3b342c110234.png" xmlns="">0Od2dixM4UEqPGd99VWuMIw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

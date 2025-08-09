@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="T_nQo62KaEyvSM8ENxiKhw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/dashboard.php" CVScreenId="07a99e11-a077-4a7c-bf2c-f540eccc2084" CvTextArea="82, 329, 81, 16" CvTextArgument="Registration" CvType="Text" DesignTimeRectangle="68, 316, 190, 41" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Registration' tag='A' /&gt;" Guid="074b9fc4-dd3e-40b0-8184-751f266a6f65" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Uipath Guru | Best Uipath Training in Hyderabad' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="07a99e11-a077-4a7c-bf2c-f540eccc2084" CvElementArea="23, 239, 29, 27" CvType="Icon" DesignTimeRectangle="26, 244, 25, 19" FullSelectorArgument="&lt;webctrl idx='2' tag='I' /&gt;" Guid="17b8c37d-cd92-4442-ba1d-6fef1777a29d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB0AAAAXCAYAAAD3CERpAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKLSURBVEhLxVVZT5pREPX/P7LJYoWwlMWy2NgCliUmLUihCNFWCigJlX3fROPDNGeSS4D7YaEh7cNJPubOnTPLucPBy/yF/jUO1g1/i+fZ8+L7afoknS9jL6RXmSsy6A2UTWepVCiRyWiieCy+kXwvpOlUmlQq1QrCobDkJ7AVKYIG/AEONBlOVs6GvSFXqNVqye/z03n4nHQ6Hfv2O30pFrCRtFVr0XgwZhK73c7Zo23tepvbVq1UqdPosA1nNpuN/XE39DHENpDfFe+k2Iqk+WyeLxy/OV5kjiAajYYrBoFaraZwMEwnnhPS6/V0ZDqixkODZqMZedwertxqtVL9V12KL5EOugOyWCzSjJRgNBipVq1R+WeZE0NSIsHkl6REtpEUgALFZdE6VOhyurhCYU8lU+wfjUT5N5L1eX38jWq3Vi+Gf5m45PbgciwaWzmHaFARzoRYICb4NR+aNOqPKPIpwrNfj61IiqEvVyiEs+zzOH4k51vnSptz33JS4NfwKimEpCR70cK9kPbbfVYkZohgaPHt99uVC1AolIpzbCG8TTwfqFaswuloKhFtJBXAG4UyRYtv8jfc1vvSPZnNZrZDULDDP/E5wR3CXCFCPCEID3fWYyuSQnGngdOV9m2Cw+Fg4VznrhfiEthpDYIUWYrLQsXLvwUBNlWxUFwskIv4BWW+Zrg7mDtGo/RsJFJBHPwQ5J2LSsSMDw8PqVKu8DJAUAhPrEEkIPYyngxsO63BdXjfeTkIBNRr9RZ2kKCNWHcQFQiw0ZAkkjl7f0bdZleKtxXpn4Dq0YXlMYhtpYS9kIo1iNWH6vDtdrlpPplLvsBeSPE+Cz8KPH/oAatS/M0pYS+ku+K/kP4GhLlkzbCxZxkAAAAASUVORK5CYII=" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="60eedfce4dd74b19bd405517d17d66af.png" xmlns="">0gOm7ayEXe06-koU33Dm1aQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

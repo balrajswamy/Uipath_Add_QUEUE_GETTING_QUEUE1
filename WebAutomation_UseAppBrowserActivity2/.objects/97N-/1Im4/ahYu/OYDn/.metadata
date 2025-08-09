@@ -1,0 +1,14 @@
+﻿{
+  "Name": "City",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "OYDny_wud0q4gInrSmEEMg",
+  "Reference": "6fOPfh1sWE640DzroYU39A/OYDny_wud0q4gInrSmEEMg",
+  "ParentRef": "6fOPfh1sWE640DzroYU39A/ahYu4KwfDkiN36Ouu3O5wA",
+  "Created": "2025-08-08T13:44:23.9678621Z",
+  "Updated": "2025-08-08T13:44:23.9678621Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

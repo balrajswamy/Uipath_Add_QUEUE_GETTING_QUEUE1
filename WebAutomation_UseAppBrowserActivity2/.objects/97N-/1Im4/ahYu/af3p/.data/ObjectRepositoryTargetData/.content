@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5a8dUtTiwUqGrSBHWgun_A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/index.php" CVScreenId="9a4677b9-9a7b-470f-b4a9-c65d10276fa0" CvElementArea="736, 490, 104, 42" CvTextArea="767, 503, 41, 19" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="738, 492, 100, 38" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='INPUT' type='submit' /&gt;" Guid="4992bcb8-86ed-4c01-8f3b-ea32a1a18801" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login Page1' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="50d1bd4db6cf4895d6739fe0e28b0e8c.png" xmlns="">00op6WgEv5Uyxn_UqHyDz0A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6_4VRNQNzE6a1MkEurMOeA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/dashboard.php" CVScreenId="5eeebe22-04cf-485c-bdbf-c6a67e721e0a" CvElementArea="23, 239, 30, 28" CvType="Icon" DesignTimeRectangle="26, 244, 25, 19" FullSelectorArgument="&lt;webctrl idx='2' tag='I' /&gt;" Guid="478f3305-6e22-460b-baba-4b624013276e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB0AAAAXCAYAAAD3CERpAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKCSURBVEhLxVVXa3JBEM3/f7RHJRg0wYYNBBsp+GJBMYo+KMYCgsbeOxPOwF681+sX8yHkwMJ1d3bOlLPjHf0B7pQb/4vj8Sh9Hw4H2ZkSNyH9+Pig+/t7KhQK9Pn5SRaLhd7f3y+S34Q0l8uRRqORrXg8rjSTcBUpnAaDQXa0Xq9lZ4vFgjPU6/UUCAQokUiQwWBg29lsJrMVuEg6GAxotVoxydPTE0ePsg2HQy5bp9Oh0WjEezhzOBxsD0SjUd4DebPZVLpWJy2VSnzh4eFBihxOdDodZwwCrVZLsViMvF4vmUwmslqt9PX1RdvtljweD2dut9up1+sp3Z+Tzudzenx8POuR2jKbzdTtdqnRaHBgCEoEmE6nla4lnJECUKC4LEqHDF0uF2co9rPZLNu/vr7ybwTr9/v5G9lerV40P5PJcHlw+e3tTXYO0SAjnAmxQEyw6/f7tFwu6eXlhXt/CTJSNP00QyGcU+x2O3I6nbIyF4tFmc1P+CcphKQme1HCm5BOp1NWJHoIZyhxtVo9NWGFQqk4xxTC28TzgWrFKNxsNrI7Spz1FMAbhTJFiSuVCpe11WqRzWbjfQgK+0AqleIKoa8QIZ4QhIc7ajgjheJCoZCsfJfW8/MzC6dcLkviEutXYxCkiFJcFio+/S0IMKnq9bo0QJLJJOXzea4O+o7WqD2bM1IAhpFIhGcuMhE9NhqN1G63eRjAKYQnxiACEHMZTwZ7vxqDSvh8PnYCAU0mE2kfJCgjxh1EBQJMNASJYMLhMI3HY5kv4CrSn4DsUYXTNohppYabkIoxiNGH7PDtdrtpv98rTRk3IcX7rNVq3H/oAaNS/M2p4Sakv8WfkH4DCOODnvhtouIAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Uipath Guru | Best Uipath Training in Hyderabad' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="68, 316, 190, 41" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Registration' tag='A' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Registration' /&gt;" Guid="d90b0c3c-d890-446b-b6a9-268b79c4e18e" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="30e7b3a7cbd26f0154add4a6fe7675cb.png" xmlns="">0cIA-GMjERkSpCYqKTGREng</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

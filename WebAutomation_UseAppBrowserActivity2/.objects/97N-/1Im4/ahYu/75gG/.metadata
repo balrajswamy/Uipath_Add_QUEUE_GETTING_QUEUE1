@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click at UserProfile",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "75gGLWkX5UWfgtK-aL1Uxw",
+  "Reference": "6fOPfh1sWE640DzroYU39A/75gGLWkX5UWfgtK-aL1Uxw",
+  "ParentRef": "6fOPfh1sWE640DzroYU39A/ahYu4KwfDkiN36Ouu3O5wA",
+  "Created": "2025-08-09T06:39:04.1342048Z",
+  "Updated": "2025-08-09T06:39:04.1342048Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

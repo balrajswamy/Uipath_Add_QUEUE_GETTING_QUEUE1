@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Exl6NrLq00S1AUsM1L7w2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/registration.php" CVScreenId="49ecd5e9-1a1a-4c73-b2d9-f7fab6574a11" CvElementArea="130, 504, 1174, 65" CvType="InputBox" DesignTimeRectangle="136, 507, 1166, 62" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='address' tag='TEXTAREA' type='' class='form-control' aaname='Address' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d277c9e3-c815-4d6b-af66-5688b6cf476d" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Uipath Guru | Best Uipath Training in Hyderabad' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="49ecd5e9-1a1a-4c73-b2d9-f7fab6574a11" CvTextArea="134, 486, 62, 15" CvTextArgument="Address" CvType="Text" DesignTimeRectangle="136, 483, 60, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Address' class='form-label' tag='LABEL' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Address' /&gt;" Guid="069ed88d-0558-4cb2-840c-6ceb65c67090" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="97f01e84d8b037e1ceab8ef749a2c385.png" xmlns="">06bd4CrKlPUuSyZpCvxOivw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
