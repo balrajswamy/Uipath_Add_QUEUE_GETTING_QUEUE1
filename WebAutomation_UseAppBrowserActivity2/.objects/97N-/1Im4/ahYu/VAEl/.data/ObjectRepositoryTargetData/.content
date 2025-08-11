@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-16"?>
-<ObjectRepositoryTargetData ContentHash="BnggH8A35EGOmOR_ZBAW0Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-  <ObjectRepositoryTargetData.Data>
-    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/registration.php" CVScreenId="b62df759-d5d3-43d6-b1fe-944c5f423cc5" CvElementArea="135, 520, 80, 40" CvTextArea="147, 531, 55, 16" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="136, 521, 77, 38" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="8d75fe98-63f0-4c3f-9ac7-31d76ac5a8ec" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Uipath Guru | Best Uipath Training in Hyderabad' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
-      <imageRef attrName="InformativeScreenshot" originalValue="bd51b6dbb605d075eda3b69c1e6329a0.png" xmlns="">0WCtcp13cFE-ACM0_cPsvnw</imageRef>
-    </TargetAnchorable>
-    <x:String x:Key="ActivityType">Click</x:String>
-  </ObjectRepositoryTargetData.Data>
-</ObjectRepositoryTargetData>
