@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-16"?>
-<ObjectRepositoryTargetData ContentHash="a8-FhppJGEmyivszBGRu_A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-  <ObjectRepositoryTargetData.Data>
-    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpauipathguru.com" CVScreenId="40751142-5956-473d-bca5-16a6768b9184" CvElementArea="562, 557, 156, 44" CvTextArea="580, 571, 121, 16" CvTextArgument="Download Now" CvType="Button" DesignTimeRectangle="564, 558, 153, 41" ElementType="Text" FullSelectorArgument="&lt;webctrl class='emd_dl_red_darker' parentid='post-4' tag='A' /&gt;" Guid="82f127ef-ee42-4500-9a2f-b1a3fdd9344b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Result Oriented RPA UiPath Training in Hyderabad only 5 weeks' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
-      <imageRef attrName="InformativeScreenshot" originalValue="f3cd6eb2ea8255dd35d61171976e71b2.png" xmlns="">0CDFXc4yFAES1hbtmTIrVsQ</imageRef>
-    </TargetAnchorable>
-    <x:String x:Key="ActivityType">CheckState</x:String>
-  </ObjectRepositoryTargetData.Data>
-</ObjectRepositoryTargetData>

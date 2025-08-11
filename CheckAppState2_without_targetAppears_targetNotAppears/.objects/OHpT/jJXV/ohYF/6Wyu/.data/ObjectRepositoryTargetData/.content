@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XUB3HUr1y0GFBtoWuhf6tQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/login.php" CVScreenId="d24cc768-70b8-4d1f-b195-ad6c919afa5e" CvElementArea="551, 356, 317, 40" CvType="InputBox" DesignTimeRectangle="561, 357, 309, 38" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='username' tag='INPUT' /&gt;" Guid="e3c46bab-bae6-4ed0-8ff4-cd3ad5b3641c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login Page' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b753772676b327fd682b06c9ca67d250.png" xmlns="">0NkIpvapFlkqC7-2fkC1xhw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

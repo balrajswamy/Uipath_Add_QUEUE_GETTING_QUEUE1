@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Login Page",
+  "Type": "Screen",
+  "Id": "ohYFrwiwHE2UqUCKX3EhBw",
+  "Reference": "oDjOTvJ17kuv_f57RmJJdQ/ohYFrwiwHE2UqUCKX3EhBw",
+  "ParentRef": "oDjOTvJ17kuv_f57RmJJdQ/jJXVTc7gz0a5pRlLRlgKGg",
+  "Created": "2025-08-11T05:34:24.2933245Z",
+  "Updated": "2025-08-11T05:34:24.2933245Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

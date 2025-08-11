@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT password",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "FzRbRI2QzkW-tKWov2zmBg",
+  "Reference": "oDjOTvJ17kuv_f57RmJJdQ/FzRbRI2QzkW-tKWov2zmBg",
+  "ParentRef": "oDjOTvJ17kuv_f57RmJJdQ/ohYFrwiwHE2UqUCKX3EhBw",
+  "Created": "2025-08-11T05:40:47.6528035Z",
+  "Updated": "2025-08-11T05:40:47.6528035Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
