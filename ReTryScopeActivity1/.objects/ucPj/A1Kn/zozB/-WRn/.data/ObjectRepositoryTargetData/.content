@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qPAKodI97k6Bv-4dfgCShg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpauipathguru.com" CVScreenId="85fbbba7-506b-4de3-84e6-77699d671958" CvElementArea="563, 356, 156, 44" CvTextArea="580, 371, 121, 16" CvTextArgument="Download Now" CvType="Button" DesignTimeRectangle="564, 358, 153, 41" ElementType="Text" FullSelectorArgument="&lt;webctrl class='emd_dl_red_darker' parentid='post-4' tag='A' /&gt;" Guid="6efab62d-250c-4b58-908d-47b10e4ec9d2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Result Oriented RPA UiPath Training in Hyderabad only 5 weeks' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="96b9f6bdf0e1f3d9d20e89cdb214c355.png" xmlns="">0s_6mKSD0qUG_2Xbz-CbdKQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

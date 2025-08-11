@@ -1,0 +1,13 @@
+﻿{
+  "Name": "chrome.exe Result Orien…",
+  "Type": "Element",
+  "Id": "7knCjCFQykqOu5DwLo6G8w",
+  "Reference": "O8Atyj5DRk6iVVyE7lmPTQ/7knCjCFQykqOu5DwLo6G8w",
+  "ParentRef": "O8Atyj5DRk6iVVyE7lmPTQ/zozBIzcM_U2Z-7yA8daDgg",
+  "Created": "2025-08-11T06:36:09.6961335Z",
+  "Updated": "2025-08-11T06:36:09.6961335Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
