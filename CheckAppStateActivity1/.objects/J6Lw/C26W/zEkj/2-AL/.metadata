@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download Now",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "2-AL0yq_dEuMC9-YurfYTw",
+  "Reference": "GIaZ0J2QDUqPuHHKtUE2YQ/2-AL0yq_dEuMC9-YurfYTw",
+  "ParentRef": "GIaZ0J2QDUqPuHHKtUE2YQ/zEkjn-nz60i5hB8BBU-F9A",
+  "Created": "2025-08-11T04:41:43.2075986Z",
+  "Updated": "2025-08-11T04:41:43.2075986Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
