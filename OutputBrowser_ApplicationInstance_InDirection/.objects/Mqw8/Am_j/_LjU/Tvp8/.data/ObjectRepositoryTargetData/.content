@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rNTNT5Ce9kCclDc52rOOmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="48ebd068-51f1-4a35-a900-e39807b80a77" CvElementArea="166, 171, 85, 26" CvTextArea="193, 177, 28, 12" CvTextArgument="Close" CvType="Button" DesignTimeRectangle="165, 170, 85, 27" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Close' /&gt;" Guid="1fa52d06-ec75-437c-a856-d03a209a2ef0" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Teacher' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="48ebd068-51f1-4a35-a900-e39807b80a77" CvElementArea="76, 170, 84, 26" CvTextArea="104, 177, 27, 12" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="75, 170, 85, 27" ElementType="Button" FuzzySelectorArgument="&lt;wnd ctrlid='2' title='&amp;amp;Save' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Save' /&gt;" Guid="9a0f034d-235d-4e32-ad5a-cb2f173799cb" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9d614b6e084759b73f88a7721c45dcd8.png" xmlns="">0RZgSEwTuQUWXFPw_kSp5qg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

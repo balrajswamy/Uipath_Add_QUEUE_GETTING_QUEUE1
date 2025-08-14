@@ -1,0 +1,12 @@
+﻿{
+  "Name": "School Management System",
+  "Type": "App",
+  "Id": "Mqw8r4LAy0CfacfdAiHDWg",
+  "Reference": "uxJivImRBkSPf_rRsaEakw/Mqw8r4LAy0CfacfdAiHDWg",
+  "Created": "2025-08-14T15:59:44.7772979Z",
+  "Updated": "2025-08-14T15:59:44.7772979Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
