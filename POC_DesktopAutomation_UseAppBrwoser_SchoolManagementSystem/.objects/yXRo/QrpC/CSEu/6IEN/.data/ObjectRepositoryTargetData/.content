@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eEbRLJTlBUaxm6QwaqaAUA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="70bcad0c-6714-4889-a3c2-557d8ea6506f" CvElementArea="86, 85, 223, 23" CvType="InputBox" DesignTimeRectangle="87, 86, 221, 21" FullSelectorArgument="&lt;wnd ctrlid='1' /&gt;" Guid="53d09f98-7f10-4963-a98a-8822b8a133a4" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Teacher' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="70bcad0c-6714-4889-a3c2-557d8ea6506f" CvTextArea="13, 90, 61, 12" CvTextArgument="Phone home" CvType="Text" DesignTimeRectangle="13, 90, 61, 12" ElementType="Text" Guid="eb740d8c-d164-4e21-9a1a-666f96f90008" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6c71f9a54cedebcc16d7e42c24869f07.png" xmlns="">0ePsBc6ovy0io2JgosVO4Mw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

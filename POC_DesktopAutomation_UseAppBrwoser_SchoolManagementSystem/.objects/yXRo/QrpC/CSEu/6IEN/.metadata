@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Phone home",
+  "Type": "Element",
+  "Id": "6IENvRe5zku--mDnh8Zpfw",
+  "Reference": "zwtPYciBFUyQ_xEda-L2Qg/6IENvRe5zku--mDnh8Zpfw",
+  "ParentRef": "zwtPYciBFUyQ_xEda-L2Qg/CSEu8wrbdkCmypM03qb5Tg",
+  "Created": "2025-08-14T09:10:50.2873978Z",
+  "Updated": "2025-08-14T09:10:50.2873978Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

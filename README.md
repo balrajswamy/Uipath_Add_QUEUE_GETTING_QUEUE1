@@ -1,2 +1,0 @@
-# Uipath_InvokeCodeActivity_to_do_summation
-# Uipath_InvokeCodeActivity1
