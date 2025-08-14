@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-16"?>
-<ObjectRepositoryTargetData ContentHash="9SPI_jXNn0KNcLQBPnNt9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-  <ObjectRepositoryTargetData.Data>
-    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8afa7914-b27d-4333-b3b7-bff28a410b06" CvElementArea="102, 29, 28, 30" CvTextArea="107, 38, 21, 12" CvTextArgument="Thu" CvType="Button" DesignTimeRectangle="100, 27, 33, 33" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='6' title='Thu' /&gt;" Guid="c4417608-c6b3-486a-a690-ac9305c4f739" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='Days' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
-      <imageRef attrName="InformativeScreenshot" originalValue="a2ee89f28acb980804402685b1eeccc4.png" xmlns="">05ZIy8NWp4Uit4idgB9rjDg</imageRef>
-    </TargetAnchorable>
-    <x:String x:Key="ActivityType">Click</x:String>
-  </ObjectRepositoryTargetData.Data>
-</ObjectRepositoryTargetData>

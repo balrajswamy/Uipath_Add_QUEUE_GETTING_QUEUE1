@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Web and Desktop Automation",
+  "Type": "Screen",
+  "Id": "jNz2S0c2GUar72OwHElG2w",
+  "Reference": "vCuWSNq9TkShPf6BxyzvaQ/jNz2S0c2GUar72OwHElG2w",
+  "ParentRef": "vCuWSNq9TkShPf6BxyzvaQ/Hn3hrqW0xkaK0WZbQsHBcw",
+  "Created": "2025-08-14T14:47:15.4594946Z",
+  "Updated": "2025-08-14T14:47:15.4594946Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
