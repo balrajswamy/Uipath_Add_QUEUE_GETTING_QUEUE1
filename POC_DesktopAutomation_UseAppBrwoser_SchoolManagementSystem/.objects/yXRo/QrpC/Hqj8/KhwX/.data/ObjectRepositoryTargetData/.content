@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aDgJzowoBEayAYMEyQH0qg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="15b84017-07da-43c7-b800-9f42ebbda62c" CvElementArea="80, 187, 270, 23" CvType="InputBox" DesignTimeRectangle="81, 188, 269, 22" FullSelectorArgument="&lt;wnd ctrlid='6' /&gt;" Guid="9c3d5c6c-791f-4448-a079-43837e56ab3c" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Student' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="dbf408e9effd0488f7015372a6f2faa8.png" xmlns="">0uogI1ttqJE2RjeLJvOqoQw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

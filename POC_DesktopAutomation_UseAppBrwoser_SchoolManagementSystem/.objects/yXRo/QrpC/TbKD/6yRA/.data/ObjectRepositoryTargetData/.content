@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WkxAdcjPr02mKjtx-SIRMA" Reference="zwtPYciBFUyQ_xEda-L2Qg/6yRAtVMF5kuDfqzV2Gljqg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="216, 183, 29, 23" Guid="e6dd5f5f-d30c-4f00-a0f7-44c2fcd31521" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB0AAAAXCAYAAAD3CERpAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB5SURBVEhL7dXRCYAwDEXRrNutslsW6AaVCBV8NiKJqX40cH+i5UARpFprmx3hYkbfoMzcstM5oaWUlpmIXNF9Y4weiORGvaPXGkLxQ3jSQhd6zPAAkVkaasH4zusowvgsDe0w7tLRuxb6X7T/iD25UD0UbYjqMjtENxVjRPjr/kFaAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Class' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="441d101d-e3f9-4842-994d-7b06106b61dc" CvTextArea="18, 190, 48, 12" CvTextArgument="Start date" CvType="Text" DesignTimeRectangle="18, 190, 48, 12" ElementType="Text" Guid="a6ed0373-f1aa-49de-99c8-a780a13c1234" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="86a96ab9cf63909dcb2f389c22632051.png" xmlns="">0HjfYW2i0W02eP1Md9yGCxQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

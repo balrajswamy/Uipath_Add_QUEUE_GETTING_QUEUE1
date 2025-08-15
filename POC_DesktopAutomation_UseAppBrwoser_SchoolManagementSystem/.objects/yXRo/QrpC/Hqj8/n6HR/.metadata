@@ -1,0 +1,13 @@
+﻿{
+  "Name": "smans.exe New Student(3)",
+  "Type": "Element",
+  "Id": "n6HRulzpQkOdnUhcKNMmFA",
+  "Reference": "zwtPYciBFUyQ_xEda-L2Qg/n6HRulzpQkOdnUhcKNMmFA",
+  "ParentRef": "zwtPYciBFUyQ_xEda-L2Qg/Hqj8xMoNTU2tlANtz4hehw",
+  "Created": "2025-08-15T09:44:08.350154Z",
+  "Updated": "2025-08-15T09:44:08.350154Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

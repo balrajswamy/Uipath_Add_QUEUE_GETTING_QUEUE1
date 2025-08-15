@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome POC workflow setup",
+  "Type": "App",
+  "Id": "yXRoQ7HaKU-QYLsNneFIVQ",
+  "Reference": "zwtPYciBFUyQ_xEda-L2Qg/yXRoQ7HaKU-QYLsNneFIVQ",
+  "Created": "2025-08-14T07:49:49.3530262Z",
+  "Updated": "2025-08-14T07:49:49.3530262Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

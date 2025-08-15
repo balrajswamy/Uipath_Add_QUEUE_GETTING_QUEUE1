@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2Ztk6vSy7ESXfL5cxx5Qgg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="8, 31, 38, 19" FullSelectorArgument="&lt;ctrl automationid='MenuBar' name='Application' role='menu bar' /&gt;&lt;ctrl name='New' role='menu item' /&gt;" Guid="9d02645e-f419-41be-9479-75cc46b4664d" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='School Management System' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="35, 8, 160, 21" Guid="a4ce4de2-9c94-4844-94b9-8fa47df62d72" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAKAAAAAVCAYAAADByOXrAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALlSURBVGhD7ZY7cioxFES9/4yYkJSYkA2wA7bBAnjVwXE1PbqawaYs46fglJkr3a96NP643W73yWQUH2mYTH6SKcDJUBYCvFwu991u90muO9fr9b7f7xf276D8h8NhYRfKdTweF3Yhn8rvf+N8Pn+e36vP59U8CDAFpWc1k07V/lewJkANVXndrmfZK7+/Rm9GuaZnkfvWWLt8XsWDAFVodcO0GCFA1Xc6nR7sepa98vtr9GakCyPn8xWGCFAocdWAmuZq1x4EqN/Y/W1ze95c1VpvuMql9RQ9efHjRvRasVf15r8efvNL3B7L83ssr1t7/FOo3Mwv6+dm97z047kVo1en95522fJsOEOPx17gQqo+68/02WIhQEEAL1i2FCbFY1chHIJ+ewEMbm1tTYA0SG288T0/Yvfqdfxmz1p1IL7mXwzF5eC1h9iIlJplZ5/3gp/+MhP2KQa5er16HASBv58feTI/MDOR+Zg5cbb0WdEUIPgAvCDIT7A/a1iZnGZ7a9msgwB9T8tGft5KF2BVLzWwv+oje/QcApFQl35nbS6G9OcA08efc62CF077vW7OgFq0h1qBmfkeJ+dP3KrPiq4APaAXBHmAeTgtkWlPby2bcLxZ/fYbzP0U3xun9l698qWm7EOxWz6tPmDrwbTm2vL5igCF39L0kj0J1eu1pAArIW3ts+JBgCrWC5MzxStwBusdqGL5muJuWcsmHG82r/sUIMLQ360CJJZiY9dvr0exqz6crQfTmmvLx5+zD0exyCv8ZUR8la/PIOuvXpTcV/VZsbgBFTCv2dYajVYHKhAJeKxqLZvI/D5cz+V+DEzwmZQ968sXxn18n+J6375GfKgOsHcw7k/s9MlnzqJ1A3s8LhD389zem++lL2x5XuR9ps8WCwFO+uSQ3w1/eX4DU4BPkjfIO+H/D/4WpgBX8M95fqbeCT7ZaR/NFOBkKFOAk6FMAU6GMgU4GcoU4GQoU4CTofwDT6+bEehJCNsAAAAASUVORK5CYII=" SearchSteps="Image" TargetType="ImageBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d5c3fa5dfd8df9d1553f9f8de2b699bc.png" xmlns="">0LXvYyc6MBkC0YrSzPhBr0g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

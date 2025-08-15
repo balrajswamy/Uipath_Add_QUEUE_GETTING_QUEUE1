@@ -1,0 +1,13 @@
+﻿{
+  "Name": "smans.exe School Manage…",
+  "Type": "Element",
+  "Id": "LUWQE1nl4EefAqkW2REfCA",
+  "Reference": "zwtPYciBFUyQ_xEda-L2Qg/LUWQE1nl4EefAqkW2REfCA",
+  "ParentRef": "zwtPYciBFUyQ_xEda-L2Qg/CSEu8wrbdkCmypM03qb5Tg",
+  "Created": "2025-08-15T10:23:48.4822948Z",
+  "Updated": "2025-08-15T10:23:48.4822948Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

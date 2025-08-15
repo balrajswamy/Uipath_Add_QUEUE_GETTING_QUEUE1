@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YdZN7oJLB0iC1N3fESy5xw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="41, 6, 63, 20" Guid="8eb485ba-3137-4b79-b086-c7b175d715a1" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAD8AAAAUCAYAAAA6NOUqAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACzSURBVFhH7Y9dDoAwCIO5/2l3A02MGiw/Y5NkD+yhCf1aJ1Br7agqQlBJ+/iq2sdXlTieiISws0rZ+5jHW36lsnfpHm+xFcreY/r4h2VlyKOd0bc/fW540WOez8giM/qR7O0IoBSRPR6ldbV3UPhdZEaPb2qZ2EcApYgMvdedySIzesystz9cAOcHFvOWmMkiM/qR7O0IcBe5sKP1/mbc92btey1HzrsXR1BJ+/iq2sdX1QnsxmuFv4mYzwAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='msvb_lib_monthview' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="af79aa2552aace50f3e4c0eb8d566936.png" xmlns="">0t7pfIiRl3EiEgPR8vO9m_Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

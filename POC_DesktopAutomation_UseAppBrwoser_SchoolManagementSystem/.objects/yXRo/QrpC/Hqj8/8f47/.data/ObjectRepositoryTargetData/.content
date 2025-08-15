@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="y1og8j6N5kepQIXA0xCVhw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="6a8048e1-b5d6-4817-8734-bd63c6f01793" CvElementArea="80, 95, 269, 23" CvType="InputBox" DesignTimeRectangle="81, 96, 269, 22" FullSelectorArgument="&lt;wnd ctrlid='9' /&gt;" Guid="764e1af0-cdd5-49c8-8ef8-6d28186849e0" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Student' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="6, 99, 53, 17" Guid="afff91d2-4e8a-46b3-b391-3bd21d90c66d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADUAAAARCAYAAAB92+RQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACVSURBVEhL7ZNRDoAgDEN3/9NyA01IMLOhMKEfgn68wFoZa4KWUjp2w1DYge+FMrML9N4MDYVBfI3eKKo+SDhU1HuCqg8yHKr4+DzZk63pWKugobJZGaTovb2vo7qKZqjbh2R43CM9He9RIA+F50b0WWgovJANz/a+juoqaKhskn+qeH7tnWnp2HuWZqhV+UOtwh9qFU6D25gg9KnF9wAAAABJRU5ErkJggg==" SearchSteps="Image" TargetType="ImageBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4971efb113434b4a2e7db6c8c9219825.png" xmlns="">0eYwwdcgvYE62kAHuLjizuw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="suvJIXBRAEmGzGrhMpJLcQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4a3b2a5c-a84d-4f0b-8662-8552012bfbe7" CvElementArea="1342, 5, 19, 18" CvType="CloseButton" DesignTimeRectangle="1328, 1, 47, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Close' role='push button' /&gt;" Guid="104f6871-08d6-4e48-995a-a3d1ab7321fc" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='School Management System' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bd7ca8a95f8d13c649316eac0fe8c812.png" xmlns="">0gvlUfP2nsE-pUOdYmC4ziw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

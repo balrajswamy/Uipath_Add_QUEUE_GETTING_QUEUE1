@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fLxJOGY5yUugaMkjaLM2Gw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c7bc3ad5-cd7e-42a4-8589-cd9471b3cff3" CvElementArea="101, 65, 61, 23" CvTextArea="122, 70, 17, 12" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="100, 65, 61, 23" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='2' title='OK' /&gt;" Guid="6b03da71-d3e7-4366-8311-3440d79c345f" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='Days' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c7bc3ad5-cd7e-42a4-8589-cd9471b3cff3" CvElementArea="165, 65, 60, 23" CvTextArea="177, 70, 34, 12" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="164, 65, 61, 23" ElementType="Button" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='Cancel' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='Cancel' /&gt;" Guid="9531d004-4df6-4bf6-a743-f45e883d0cfa" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bb5071cebcb4498fc530c63af31bb056.png" xmlns="">0Ri0eJqFVoUaFrLSio3jgzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

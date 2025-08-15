@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BWcRISb3qUW_U8IT40G1WA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a59849d3-304d-4f3a-bfa8-8d5c6e84f63d" CvElementArea="98, 186, 143, 19" CvType="InputBox" DesignTimeRectangle="95, 184, 149, 25" FullSelectorArgument="&lt;wnd cls='DTPicker20WndClass' /&gt;" Guid="140f6a2b-00ea-445a-817a-6a5792835389" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJUAAAAZCAYAAAA40GzsAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFeSURBVGhD7ZbBjcMwDATVrrtyb27AHSRQAgbKaimZku4e8Q6wDy7p4ADN49J5ng9FWZmEhaLM5iPVvu+KMpwMlWrbNkUJ5ziOtlTiXmQhZiKpRIUJMYI5I6nEFyhEJJJKUFCISKakSilVM4bh7b2+xLuJ9GWHO/EGhYhkSCrvMXBm4I3NXt/qet9e7UUNChHJkFQGPg7ODLzxHhpnRvRb717UoBCRLJeqDAN776FxZkS/Le97f+fdQSFeUpB/Gyx/KlVrZl05Rx4av/N2rMM9zoJL5YmFN0ulQmxfioLfXOm93eiM9PZ3BIXwxMLdv0nV6npSIazHrpxxx7hyczdQCIwn1HKpejPrIlKxLoO995sG9jiLvlStLJXKOouHd+P1RrnHu17X2okaFCKSKanE74JCRCKpBAWFiERSCUoWIr/9aCSVqMhvPpumVHmpKCOhUgkxSyWVoqyKpFKW5wnysBondExyJAAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Class' /&gt;" SearchSteps="Selector, Image, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a59849d3-304d-4f3a-bfa8-8d5c6e84f63d" CvTextArea="18, 190, 48, 12" CvTextArgument="Start date" CvType="Text" DesignTimeRectangle="18, 190, 48, 12" ElementType="Text" Guid="d1eda4fc-f32e-4d65-b8b5-d7cea805adb8" ImageBase64="" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="bd9c540a-c32d-423f-883e-bb0a2a44e38a" CvElementArea="97, 186, 143, 20" CvType="InputBox" DesignTimeRectangle="97, 186, 143, 20" FuzzySelectorArgument="&lt;wnd cls='DTPicker20WndClass' check:text='15-08-2025' /&gt;" Guid="6776ce30-141d-4b6a-9e92-bb273455b5bb" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2bd323644b796a909bdf2a260436f89a.png" xmlns="">0NPgV1yyuK0CFYKWoqyEb4A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

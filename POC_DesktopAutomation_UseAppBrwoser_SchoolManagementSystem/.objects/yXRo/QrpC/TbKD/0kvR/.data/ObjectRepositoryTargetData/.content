@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M6__JFliB0aKEw23J0M9TQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="45, 1, 53, 32" Guid="b19a6a6c-458b-4cae-828f-e134d66670d6" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADUAAAAgCAYAAACy/TBYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACzSURBVFhH7ZlRCoQwDERz/9P2Bi5bEGS2Y602rFNGeNBMbNqHn8a24BOllG01LKWCpVSwlAqWUsFSEVHB/G3ISfXuUPsYMvZhvaHZXDl/ihRmrMb97D2sexlySQqHjNQzemzNeK1Uq2YZMiSFYL9V3+2xDOsWXSk2hF1uX2P9ZB9bt6h9DBE2BPPjpTJ6Z2f/9DDM5uxCs0iXwq+QLfQlXeofWEoFS6lgKRUspULgb5AVng8KUZXMjldwtQAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='msvb_lib_monthview' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0b078171-da15-4235-9885-8242c2d377e8" CvElementArea="5, 7, 21, 16" CvType="Button" DesignTimeRectangle="5, 7, 21, 16" ElementType="Button" Guid="7686ab79-409a-4df7-b8e7-739df3b746e6" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="db5afe022db2426426a6f618742fd435.png" xmlns="">0Dknh-7itm0KupEDUoNQgWg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
