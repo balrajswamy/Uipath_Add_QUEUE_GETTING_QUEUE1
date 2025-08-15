@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-16"?>
-<ObjectRepositoryScreenData ContentHash="YuqHN3IK1UCkpDsxw1KUHw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-  <ObjectRepositoryScreenData.Data>
-    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Student' /&gt;" Url="[Nothing]" />
-  </ObjectRepositoryScreenData.Data>
-</ObjectRepositoryScreenData>
