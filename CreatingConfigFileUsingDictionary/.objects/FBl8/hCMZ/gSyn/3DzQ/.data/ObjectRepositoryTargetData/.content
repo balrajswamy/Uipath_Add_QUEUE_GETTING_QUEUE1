@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-16"?>
-<ObjectRepositoryTargetData ContentHash="XOVgPyW-p0SVTvhr2fG7xg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-  <ObjectRepositoryTargetData.Data>
-    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="835dd281-4f59-4181-8c0c-8db3bb2a0b0d" CvTextArea="659, 107, 64, 12" CvTextArgument="Add Teacher" CvType="Text" DesignTimeRectangle="659, 107, 64, 12" ElementType="Text" Guid="e393cc15-006a-4eeb-8b99-ddaa97ffef22" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='School Management System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
-      <imageRef attrName="InformativeScreenshot" originalValue="c4567c30a51634730ca9b268b14ab3f1.png" xmlns="">06c7Jt49vVUa_XlSj1bfR9Q</imageRef>
-    </TargetAnchorable>
-    <x:String x:Key="ActivityType">Click</x:String>
-  </ObjectRepositoryTargetData.Data>
-</ObjectRepositoryTargetData>
