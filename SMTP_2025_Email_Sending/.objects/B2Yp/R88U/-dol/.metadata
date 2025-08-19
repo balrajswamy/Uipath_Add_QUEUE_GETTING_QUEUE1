@@ -1,0 +1,13 @@
+﻿{
+  "Name": "School Management System",
+  "Type": "Screen",
+  "Id": "-dolzyopkkqRUNyrvnvFTw",
+  "Reference": "KWJGXSAOcEW6O5ptaO-sWA/-dolzyopkkqRUNyrvnvFTw",
+  "ParentRef": "KWJGXSAOcEW6O5ptaO-sWA/R88UC4ND3UaDH7m2T2FkiA",
+  "Created": "2025-08-19T16:18:49.70586Z",
+  "Updated": "2025-08-19T16:18:49.70586Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
