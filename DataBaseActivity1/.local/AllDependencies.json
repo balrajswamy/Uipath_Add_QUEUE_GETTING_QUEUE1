@@ -23649,11 +23649,11 @@
   },
   "project": {
     "restore": {
-      "projectUniqueName": "BulkInsertingDataBaseActivity",
-      "projectName": "BulkInsertingDataBaseActivity",
-      "projectPath": "D:\\UIPATH_PRACTICES\\UIPATH_8AM_BATCH\\BulkInsertingDataBaseActivity\\.local",
+      "projectUniqueName": "DataBaseActivity1",
+      "projectName": "DataBaseActivity1",
+      "projectPath": "D:\\UIPATH_PRACTICES\\UIPATH_8AM_BATCH\\DataBaseActivity1\\.local",
       "packagesPath": "C:\\Users\\balra\\.nuget\\packages\\",
-      "outputPath": "D:\\UIPATH_PRACTICES\\UIPATH_8AM_BATCH\\BulkInsertingDataBaseActivity\\.local",
+      "outputPath": "D:\\UIPATH_PRACTICES\\UIPATH_8AM_BATCH\\DataBaseActivity1\\.local",
       "UsingMicrosoftNETSdk": false,
       "restoreAuditProperties": {
         "enableAudit": "False"

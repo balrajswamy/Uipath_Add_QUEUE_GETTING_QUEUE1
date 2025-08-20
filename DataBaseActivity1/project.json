@@ -1,7 +1,7 @@
 {
-  "name": "BulkInsertingDataBaseActivity",
-  "projectId": "4240d835-92fe-498c-9412-65b92e24fd3f",
-  "description": "BulkInsertingDataBaseActivity",
+  "name": "DataBaseActivity1",
+  "projectId": "0c2a7217-93c9-43ed-8161-8d62b8e6c245",
+  "description": "DataBaseActivity1",
   "main": "Main.xaml",
   "dependencies": {
     "UiPath.Database.Activities": "[2.0.0]",
@@ -50,7 +50,7 @@
   "entryPoints": [
     {
       "filePath": "Main.xaml",
-      "uniqueId": "73c430ec-87dc-4f8f-a2af-622b71dd4876",
+      "uniqueId": "137abe08-2e83-4168-b558-8395b6b9b00c",
       "input": [],
       "output": []
     }

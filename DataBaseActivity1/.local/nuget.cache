@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9c7tb3dSm4s=",
+  "dgSpecHash": "fWhm+1y+TAo=",
   "success": true,
-  "projectFilePath": "D:\\UIPATH_PRACTICES\\UIPATH_8AM_BATCH\\BulkInsertingDataBaseActivity\\.local\\",
+  "projectFilePath": "D:\\UIPATH_PRACTICES\\UIPATH_8AM_BATCH\\DataBaseActivity1\\.local\\",
   "expectedPackageFiles": [
     "C:\\Users\\balra\\.nuget\\packages\\azure.core\\1.44.1\\azure.core.1.44.1.nupkg.sha512",
     "C:\\Users\\balra\\.nuget\\packages\\azure.identity\\1.13.1\\azure.identity.1.13.1.nupkg.sha512",
