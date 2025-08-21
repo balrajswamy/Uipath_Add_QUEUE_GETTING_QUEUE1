@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VGOUMfighkKpfcvq2vs3wg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com" CVScreenId="28422323-e4a4-4268-a1c0-2d3c68805ba5" CvElementArea="576, 383, 261, 40" CvType="InputBox" DesignTimeRectangle="579, 384, 259, 38" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='username' tag='INPUT' /&gt;" Guid="1a6decc5-ad3e-4c5a-b9ad-62247d8b4567" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login Page1' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="28422323-e4a4-4268-a1c0-2d3c68805ba5" CvTextArea="528, 314, 90, 31" CvTextArgument="Sign In" CvType="Text" DesignTimeRectangle="530, 309, 308, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H3' type='' class='' aaname='Sign In' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sign In' /&gt;" Guid="f22b8772-1cd2-424e-959e-04585f0c0e61" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0509bfeec22e1d8bdb64613fa4f7130d.png" xmlns="">0I87ZoL_uxE6gp9C32ULtXA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

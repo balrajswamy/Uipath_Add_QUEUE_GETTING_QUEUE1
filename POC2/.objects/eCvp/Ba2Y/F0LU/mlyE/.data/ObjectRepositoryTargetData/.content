@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8Udp7qZtakiM7kS_175mMw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/datatables.php" DesignTimeRectangle="1299, 137, 40, 40" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='dropdownMenu3' tag='IMG' /&gt;" Guid="dd67b33c-795a-494d-908f-fdc1088fdb67" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Uipath Guru | Best Uipath Training in Hyderabad' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4ad3563bb4d247fc0b7662f2d607583a.png" xmlns="">0sM80rGIHzU254tdMCgGTWQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

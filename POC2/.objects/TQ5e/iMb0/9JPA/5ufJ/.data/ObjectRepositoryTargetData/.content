@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Yk8pdRSkNkiJgwhMBtkUww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com/index.php" CVScreenId="47212e77-05a5-4477-b6e0-1dda2a43e8ef" CvType="AnyWordGroup" DesignTimeRectangle="530, 529, 308, 24" ElementType="Text" FullSelectorArgument="&lt;webctrl isleaf='1' tag='DIV' /&gt;" Guid="b2eae686-9517-4cfc-ac6d-08a90608c38a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login Page1' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="32c2feb04c85db49a200bd41a78b1f26.png" xmlns="">0y4GhbJWQkkqfKt5ln7pwXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

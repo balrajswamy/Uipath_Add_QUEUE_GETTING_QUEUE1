@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wmn0i-kg_kGbiP885aX7jA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rspiders.com" CVScreenId="c64a6389-70b2-4978-bd2b-3c3aafba609a" CvElementArea="521, 11, 237, 39" CvType="Button" DesignTimeRectangle="726, 14, 28, 28" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Login Page1 - Google Chrome' role='pane' /&gt;&lt;ctrl name='Login Page1' role='page tab' /&gt;&lt;ctrl name='Close' role='push button' /&gt;" Guid="a30ec039-54f8-4923-9314-abf47b451bc0" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Login Page1 - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c64a6389-70b2-4978-bd2b-3c3aafba609a" CvElementArea="521, 11, 237, 39" CvTextArea="555, 22, 65, 15" CvTextArgument="Login Page1" CvType="Button" DesignTimeRectangle="512, 8, 256, 41" ElementType="TabPage" FuzzySelectorArgument="&lt;ctrl name='Login Page1 - Google Chrome' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Login Page1' role='page tab' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Login Page1' /&gt;" Guid="63c0528e-2596-40ee-9c86-a5b96f6b0ae8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f57d6c98be54c1e7955f6c6c9fc8677f.png" xmlns="">04Kc9ImYe7kq8cTYI74b-UA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
