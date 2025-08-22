@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ode_dbsdkECwJ4jpJcrJ-g" Reference="yqnjKlTxDU-bLBkQiVKfkw/7vibCZrYpE6Q-igT9k2OOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1af8f8ba-5b3d-468a-8fb1-ed19f13bc521" CvElementArea="76, 170, 84, 26" CvTextArea="104, 177, 27, 12" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="76, 170, 84, 26" ElementType="Button" FullSelectorArgument="[varSelector2]" Guid="58df5369-902d-4c55-b56b-7a299650679d" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Teacher' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="1af8f8ba-5b3d-468a-8fb1-ed19f13bc521" CvElementArea="76, 170, 84, 26" CvTextArea="104, 177, 27, 12" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="75, 170, 85, 27" ElementType="Button" FuzzySelectorArgument="&lt;wnd ctrlid='2' title='&amp;amp;Save' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Save' /&gt;" Guid="97384f2f-a3a1-4a9d-a534-b14838b577bd" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8ef28a0986d43df4933f976b040a1f1c.png" xmlns="">0JD64mZiDoUqd1Ztpaz8jLg</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="varSelector2" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

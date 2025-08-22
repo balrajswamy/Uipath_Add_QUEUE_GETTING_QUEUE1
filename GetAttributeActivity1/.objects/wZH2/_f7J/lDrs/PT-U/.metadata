@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Phone mobile",
+  "Type": "Element",
+  "Id": "PT-UunjH-0S8aWVEBxOz8g",
+  "Reference": "yqnjKlTxDU-bLBkQiVKfkw/PT-UunjH-0S8aWVEBxOz8g",
+  "ParentRef": "yqnjKlTxDU-bLBkQiVKfkw/lDrsRf6VAU2J2zx7CXjWyg",
+  "Created": "2025-08-22T05:36:22.6332158Z",
+  "Updated": "2025-08-22T05:36:22.6332158Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
