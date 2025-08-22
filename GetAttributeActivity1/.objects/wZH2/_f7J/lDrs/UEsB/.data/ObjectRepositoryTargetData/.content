@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-16"?>
-<ObjectRepositoryTargetData ContentHash="tEc7LT2dr0eT3B3kx9XoMg" Reference="yqnjKlTxDU-bLBkQiVKfkw/UEsBXEgMPEqLI6SSy7FGxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-  <ObjectRepositoryTargetData.Data>
-    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f9c7690d-99fe-4f1d-97a5-1471904aac11" CvElementArea="76, 170, 84, 26" CvTextArea="104, 177, 27, 12" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="75, 170, 85, 27" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='2' aaname='Save' /&gt;" Guid="941beee3-44d5-4aae-9fb2-e0b842ca04ca" ScopeSelectorArgument="&lt;wnd app='smans.exe' cls='ThunderRT6FormDC' title='New Teacher' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
-      <imageRef attrName="InformativeScreenshot" originalValue="3d783fe67bae58d2853e81c527c978b7.png" xmlns="">0MkdjEFxhvkWiW8PlLGe_DQ</imageRef>
-    </TargetAnchorable>
-    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
-  </ObjectRepositoryTargetData.Data>
-</ObjectRepositoryTargetData>
