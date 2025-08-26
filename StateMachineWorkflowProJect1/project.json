@@ -1,10 +1,9 @@
 {
-  "name": "LoginProject",
-  "projectId": "35a5fdbb-69b7-4e25-9091-f4744f03c323",
-  "description": "LoginProject",
+  "name": "StateMachineWorkflowProJect1",
+  "projectId": "641af455-633f-4bf8-ae47-984910bc191c",
+  "description": "StateMachineWorkflowProJect1",
   "main": "Main.xaml",
   "dependencies": {
-    "AcmeLogin": "[1.0.1]",
     "UiPath.System.Activities": "[25.6.1]"
   },
   "webServices": [],
@@ -47,7 +46,7 @@
   "entryPoints": [
     {
       "filePath": "Main.xaml",
-      "uniqueId": "ba9d57f7-b0be-4630-932a-b51fae5c3605",
+      "uniqueId": "4b02d2fb-fd0b-4ea8-bd12-789c9bbe6bb2",
       "input": [],
       "output": []
     }
